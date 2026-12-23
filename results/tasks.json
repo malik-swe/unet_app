@@ -1,0 +1,34 @@
+{
+  "pedestrian": {
+    "title": "Pedestrians (Penn-Fudan)",
+    "foreground": "pedestrian",
+    "metrics": {
+      "dice_pooled": 0.7709487676620483,
+      "iou_pooled": 0.6272714734077454,
+      "dice_mean": 0.7655256390571594,
+      "iou_mean": 0.6318373680114746,
+      "pixel_accuracy": 0.92037841796875,
+      "background_accuracy": 0.83324462890625,
+      "n_train": 119,
+      "n_val": 26,
+      "n_test": 25
+    },
+    "citation": "Penn-Fudan Database for Pedestrian Detection and Segmentation, https://www.cis.upenn.edu/~jshi/ped_html/"
+  },
+  "liver": {
+    "title": "Liver region (ultrasound)",
+    "foreground": "liver",
+    "metrics": {
+      "dice_pooled": 0.9055635333061218,
+      "iou_pooled": 0.8274244666099548,
+      "dice_mean": 0.8914923667907715,
+      "iou_mean": 0.8129379749298096,
+      "pixel_accuracy": 0.9617254083806818,
+      "background_accuracy": 0.7996681906960227,
+      "n_train": 512,
+      "n_val": 110,
+      "n_test": 110
+    },
+    "citation": "Xu Yiming et al. (2022), Annotated Ultrasound Liver images, Zenodo, https://doi.org/10.5281/zenodo.7272660"
+  }
+}
